@@ -2,10 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
-## [v1.7.1] - 2026-12-01
+## [v1.7.2] - 2026-12-01
 
 ### Added
 - The ability to make firewood out of empty crate, lure boxes, and sealing nail boxes with the hatchet.
+- New Buouyancy mechanic compatibility for empty crates, lure boxes, and sealing nail boxes.
 
 ## [v1.7.0] - 2026-08-24
 

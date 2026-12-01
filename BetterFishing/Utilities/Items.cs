@@ -32,6 +32,7 @@ namespace BetterFishing
             itemNails.allowPlacingItems = true;
             itemNails.big = false;
             itemNails.firewoodAmount = 2;
+            itemNails.buoyancy = 15;
         }
 
         internal static void InitializeLure(GameObject lure, string desc)
@@ -49,9 +50,13 @@ namespace BetterFishing
             InitializeLure(TopwaterLure, "good for catching north fish");
 
             EmptyCrate.GetComponent<ShipItemCrate>().firewoodAmount = 6;
+            EmptyCrate.GetComponent<ShipItemCrate>().buoyancy = 60;
             CrateSpoonLures.GetComponent<ShipItemCrate>().firewoodAmount = 2;
+            CrateSpoonLures.GetComponent<ShipItemCrate>().buoyancy = 15;
             CrateSwimbaitLures.GetComponent<ShipItemCrate>().firewoodAmount = 2;
+            CrateSwimbaitLures.GetComponent<ShipItemCrate>().buoyancy = 15;
             CrateTopwaterLures.GetComponent<ShipItemCrate>().firewoodAmount = 2;
+            CrateTopwaterLures.GetComponent<ShipItemCrate>().buoyancy = 15;
         }
     }
 }
