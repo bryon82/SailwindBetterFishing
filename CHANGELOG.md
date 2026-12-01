@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [v1.7.1] - 2026-12-01
+
+### Added
+- The ability to make firewood out of empty crate, lure boxes, and sealing nail boxes with the hatchet.
+
 ## [v1.7.0] - 2026-08-24
 
 ### Added

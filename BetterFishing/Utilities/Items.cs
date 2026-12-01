@@ -31,6 +31,7 @@ namespace BetterFishing
             itemNails.amount = 15;
             itemNails.allowPlacingItems = true;
             itemNails.big = false;
+            itemNails.firewoodAmount = 2;
         }
 
         internal static void InitializeLure(GameObject lure, string desc)
@@ -46,6 +47,11 @@ namespace BetterFishing
             InitializeLure(SpoonLure, "good for catching tuna");
             InitializeLure(SwimbaitLure, "good for catching eel");
             InitializeLure(TopwaterLure, "good for catching north fish");
+
+            EmptyCrate.GetComponent<ShipItemCrate>().firewoodAmount = 6;
+            CrateSpoonLures.GetComponent<ShipItemCrate>().firewoodAmount = 2;
+            CrateSwimbaitLures.GetComponent<ShipItemCrate>().firewoodAmount = 2;
+            CrateTopwaterLures.GetComponent<ShipItemCrate>().firewoodAmount = 2;
         }
     }
 }
