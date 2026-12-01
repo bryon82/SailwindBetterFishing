@@ -1,12 +1,12 @@
 ManifestFileVersion: 0
-CRC: 541915225
+CRC: 36574352
 Hashes:
   AssetFileHash:
     serializedVersion: 2
-    Hash: 8a56fbd6b86674d06aaf2c86b5c09e9a
+    Hash: c422ae2bee85b8d0cf0d047fa22f1e44
   TypeTreeHash:
     serializedVersion: 2
-    Hash: a366adb0e8d470982f78bbe1aca8b4eb
+    Hash: 11abae64f80efaa57987a117eefde96c
 HashAppended: 0
 ClassTypes:
 - Class: 1
@@ -30,6 +30,8 @@ ClassTypes:
 - Class: 65
   Script: {instanceID: 0}
 - Class: 114
+  Script: {fileID: 11500000, guid: 93821dd0b52f6794dbef880e6f006765, type: 3}
+- Class: 114
   Script: {fileID: 11500000, guid: f6fcad739cadc1b46968b10cceff7eb3, type: 3}
 - Class: 114
   Script: {fileID: 11500000, guid: 3406a2970a834fc4bbd77dd230d852b6, type: 3}
@@ -48,10 +50,13 @@ ClassTypes:
 - Class: 199
   Script: {instanceID: 0}
 Assets:
+- Assets/Custom/crate fire fish.prefab
+- Assets/Custom/crate gold albacore.prefab
 - Assets/Custom/swimbait lure.prefab
 - Assets/Custom/crate of swimbait lures.prefab
 - Assets/Custom/crate of topwater lures.prefab
 - Assets/Custom/empty crate.prefab
+- Assets/Custom/crate blue bubbler.prefab
 - Assets/Custom/sealing nails.prefab
 - Assets/Custom/spoon lure.prefab
 - Assets/Custom/topwater lure.prefab

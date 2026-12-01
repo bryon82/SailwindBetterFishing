@@ -42,13 +42,13 @@ namespace BetterFishing
             if (GameState.wasInSettingsMenu)
                 return;
 
-            if (bobber is null || floater is null)
+            if (bobber == null || floater == null)
             {
                 floater = Fish.GetPrivateField<SimpleFloatingObject>("floater");
                 bobber = Fish.GetPrivateField<Rigidbody>("bobber");
             }
 
-            if (bobber is null || floater is null)
+            if (bobber == null || floater == null)
                 return;
 
             UpdateFishWiggle(wiggleStrength);
@@ -60,7 +60,7 @@ namespace BetterFishing
             fishDead = fishDead && lastLineLength <= 15f;
             Fish.SetPrivateField("fishDead", fishDead);
 
-            if (fishDead || Fish.currentFish is null || fishEnergy <= 0f || !floater.InWater)
+            if (fishDead || Fish.currentFish == null || fishEnergy <= 0f || !floater.InWater)
             {
                 _fishForce = 0f;
                 floater.SetPrivateField("_buoyancyCoeff", 3f);
